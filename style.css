@@ -1,0 +1,71 @@
+/* 1. Page & Paper Layout */
+body {
+    background-color: #f0f2f5;
+    margin: 0;
+    padding: 40px 0;
+    font-family: 'Helvetica Neue', Helvetica, Arial, sans-serif;
+    color: #333;
+}
+
+.cv-paper {
+    width: 210mm;
+    min-height: 297mm;
+    margin: 0 auto;
+    background: white;
+    padding: 50px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.15);
+    box-sizing: border-box;
+}
+
+/* 2. Header & Contact Links */
+header { text-align: center; margin-bottom: 30px; }
+h1 { margin: 0; color: #2c3e50; font-size: 28px; }
+
+.contact-info p {
+    font-size: 14px;
+    margin: 5px 0;
+}
+
+/* Integrated Link Styling for Raw URLs */
+.contact-info a {
+    color: #2980b9 !important;
+    text-decoration: none;
+    font-weight: bold;
+    font-size: 13px; /* Slightly smaller to fit long URLs */
+    word-break: break-all; /* Prevents layout issues on narrow screens */
+}
+
+/* 3. Section Typography */
+h2 { 
+    color: #2980b9; 
+    border-bottom: 2px solid #2980b9; 
+    margin-top: 25px; 
+    padding-bottom: 5px;
+    text-transform: uppercase;
+    font-size: 18px;
+}
+
+h3 { margin: 15px 0 5px 0; font-size: 16px; color: #34495e; }
+p { margin: 5px 0; font-size: 14px; line-height: 1.5; }
+ul { margin: 5px 0; padding-left: 20px; }
+li { margin-bottom: 4px; font-size: 14px; }
+
+/* 4. Grid System (Skills & Referees) */
+.row { 
+    display: flex; 
+    justify-content: space-between; 
+    gap: 30px; 
+    margin-top: 10px; 
+}
+.column { flex: 1; }
+
+/* 5. Clean Print Protocol (Removes watermarks/paths) */
+@media print {
+    body { background: none; padding: 0; }
+    .cv-paper { box-shadow: none; margin: 0; width: 100%; }
+    
+    a {
+        text-decoration: none !important; /* Keeps the clean look in PDF */
+        color: #2980b9 !important;
+    }
+}
